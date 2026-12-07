@@ -1,0 +1,16 @@
+{
+  "name": "site-screenshot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "site-shot": "shot.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "playwright-core": "^1.65.2",
+    "zod": "^4.6.7"
+  },
+  "description": "Full-page website screenshots, tiled for design review by Claude. CLI + MCP server.",
+  "license": "MIT"
+}
